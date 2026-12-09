@@ -1,0 +1,6 @@
+{
+  "name": "MASTER AI",
+  "description": "Multilingual Android AI Voice Assistant powered by Gemini, CameraX, SpeechRecognizer, TextToSpeech, and Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

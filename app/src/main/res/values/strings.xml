@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">MASTER AI</string>
+    <string name="accessibility_service_label">MASTER AI Screen Reader</string>
+    <string name="accessibility_service_description">Allows MASTER AI to read visible on-screen text and assist with navigation only when you explicitly ask.</string>
+    <string name="notification_listener_label">MASTER AI Notification Reader</string>
+    <string name="wake_word_channel_name">MASTER Wake Word Service</string>
+    <string name="wake_word_channel_desc">Keeps voice wake-word listening active when enabled by the user.</string>
+    <string name="reminder_channel_name">MASTER Reminders &amp; Alarms</string>
+    <string name="reminder_channel_desc">Scheduled voice reminders and local alerts from MASTER AI.</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_camera">Vision</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+    <string name="firebase_notice_banner">Cloud Gemini AI requires Firebase setup (currently in local/sample mode). All device, voice, app-launch, torch, camera, alarm, and memory features work locally.</string>
+    <string name="status_online">ONLINE</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="orb_tap_to_speak">Tap Orb or say "मास्टर"</string>
+    <string name="orb_listening">Listening…</string>
+    <string name="orb_thinking">Thinking…</string>
+    <string name="orb_speaking">Speaking…</string>
+    <string name="msg_confirm_title">Confirm Message Before Sending</string>
+    <string name="msg_confirm_send">Send Message</string>
+    <string name="msg_confirm_cancel">Cancel</string>
+</resources>
